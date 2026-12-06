@@ -674,7 +674,26 @@
 {"@context":"https://schema.org","@type":"Organization","name":"Blumark24","url":"https://www.blumark24.com/","logo":"https://www.blumark24.com/assets/branding/blumark24-official-blue.png","sameAs":["https://www.instagram.com/blumark24","https://x.com/blumark24","https://www.linkedin.com/company/blumark24ksa/","https://www.tiktok.com/@blumark24"]}
 </script>
   <link rel="stylesheet" href="assets/css/future-simulator.css">
-</head>
+
+<style id="holding-preview-refinements">
+#navbar{background:linear-gradient(104deg,rgba(245,250,253,.94),rgba(223,239,250,.82))!important;backdrop-filter:blur(17px) saturate(132%);-webkit-backdrop-filter:blur(17px) saturate(132%);border-bottom:1px solid rgba(255,255,255,.78);box-shadow:0 6px 28px #051a3655}
+#navbar.scrolled{background:linear-gradient(104deg,rgba(245,250,253,.96),rgba(223,239,250,.88))!important}
+#navbar,#navbar.scrolled{padding-block:12px!important}
+#navbar .holding-brand{padding:2px;border-radius:13px;background:linear-gradient(145deg,#fff,#c9deed 54%,#fbfdff);box-shadow:0 3px 10px #0d365038,inset 0 1px 2px white;color:#102e48}
+.holding-brand-inner{display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:11px;border:1px solid #b8cedf;background:linear-gradient(150deg,rgba(255,255,255,.96),rgba(215,233,247,.78));box-shadow:inset 0 0 0 1px #ffffffaf,inset 0 1px 2px #fff;direction:ltr}
+#navbar a.holding-brand img{width:37px!important;height:37px!important;max-width:37px!important;object-fit:contain;filter:drop-shadow(0 2px 1px #084d9750)}
+.holding-brand-text{display:flex;flex-direction:column;text-align:left;gap:0;line-height:1.35}
+.holding-brand-text strong{font-size:13px;font-weight:900;text-shadow:0 1px #fff}
+.holding-brand-text small{font:700 8px/1.6 Arial,sans-serif;letter-spacing:.18em;color:#47667f}
+#navbar #menu-toggle{background:linear-gradient(145deg,#f7fbff,#d9eafa)!important;border:1px solid #90b0c7;box-shadow:0 2px 7px #17446a2e,inset 0 1px 1px #fff}
+#navbar #menu-toggle svg{color:#154972!important}
+#navbar #mobile-menu a:not(.btn-primary){color:#1a3e5d!important}
+#navbar #mobile-menu a:focus-visible,#navbar a.holding-brand:focus-visible{outline:2px solid #164d78;outline-offset:4px}
+.holding-stage{display:inline-flex;font-size:.68rem;font-weight:800;letter-spacing:.01em;border:1px solid #6eb8e7a0;border-radius:999px;padding:.22rem .6rem;color:#d0eaff;background:#16416460;margin-bottom:.25rem;line-height:1.7}
+.holding-card-link{display:inline-block;color:#a9e2ff;font-weight:750;text-decoration:underline;text-underline-offset:4px;font-size:.78rem;margin-top:.4rem}
+.holding-branch-tag{display:block;margin-top:.6rem;color:#b9def7;font-size:.68rem}
+@media(max-width:480px){#navbar,#navbar.scrolled{padding-block:9px!important}.holding-brand-inner{padding:5px 8px;gap:5px}#navbar a.holding-brand img{width:32px!important;height:32px!important;max-width:32px!important}.holding-brand-text strong{font-size:12px}.holding-brand-text small{font-size:7px}.hero-title{line-height:1.23!important}}
+</style></head>
 <body class="arabic-pattern">
 
 <!-- ══════ CODEX ANIMATED BACKGROUND — Blumark24 OS (طبق الأصل) ══════ -->
@@ -691,8 +710,7 @@
     <div class="flex items-center justify-between" style="direction:ltr;">
 
       <!-- Logo (Left) -->
-      <a href="#hero" class="flex-shrink-0 flex items-center" onclick="closeMenu()">
-        <img src="assets/branding/blumark24-official-blue.png" alt="Blumark24" style="width:160px;height:auto;object-fit:contain;max-width:180px">
+      <a href="#hero" class="flex-shrink-0 flex items-center holding-brand" aria-label="بلومارك القابضة" onclick="closeMenu()"><div class="holding-brand-inner"><img src="data:image/png;base64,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" alt=""><span class="holding-brand-text"><strong>بلومارك القابضة</strong><small>BLUMARK HOLDING</small></span></div>
       </a>
 
       <!-- Menu Toggle (Right — all sizes) -->
@@ -708,7 +726,7 @@
         <a href="#services" class="text-gray-300 hover:text-[#00A8FF] py-2" onclick="closeMenu()">شركاتنا</a>
         <a href="#pricing" class="text-gray-300 hover:text-[#00A8FF] py-2" onclick="closeMenu()">الشراكات والاستثمار</a>
         <a href="#why" class="text-gray-300 hover:text-[#00A8FF] py-2" onclick="closeMenu()">عن القابضة</a>
-        <a href="#testimonials" class="text-gray-300 hover:text-[#00A8FF] py-2" onclick="closeMenu()">لمن نعمل</a>
+        <a href="#testimonials" class="text-gray-300 hover:text-[#00A8FF] py-2" onclick="closeMenu()">المشاريع والابتكارات</a>
         <a href="#contact" class="text-gray-300 hover:text-[#00A8FF] py-2" onclick="closeMenu()">اتصل بنا</a>
         <a href="https://one.blumark24.com" target="_blank" rel="noopener" aria-label="فتح بلومارك ONE" class="btn-primary flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-white text-sm font-bold mt-2">
           <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
@@ -755,23 +773,23 @@
     <h1 class="hero-title text-4xl md:text-6xl lg:text-7xl font-black leading-tight mb-6 fade-up delay-1">
       <span class="gradient-text">بلومارك القابضة</span><br>
       <span class="text-white">أربع شركات تقنية</span><br>
-      <span class="neon-text" style="font-size: 0.85em">لكل واحدة تخصصها</span>
+      <span class="neon-text" style="font-size: 0.85em">تحت مظلة واحدة</span>
     </h1>
 
     <!-- Sub -->
     <p class="hero-sub text-lg md:text-xl text-gray-400 max-w-3xl mx-auto mb-10 leading-relaxed fade-up delay-2">
-      مجموعة سعودية تضم أربع شركات تقنية. نوجّه الجهات الحكومية والمستثمرين والمنشآت والأفراد إلى الشركة أو المسار المناسب.
+      ندير شركاتنا في الأنظمة المؤسسية والخدمات الرقمية وبرمجيات التشغيل والحلول البلدية. من هنا تتعرّف على أعمال المجموعة، وتصل إلى الشركة أو مسار التعاون المناسب.
     </p>
 
     <!-- CTAs -->
     <div class="flex flex-col sm:flex-row gap-4 justify-center items-center fade-up delay-3">
-      <button onclick="location.hash='services'" class="fs-hero-sim-btn" >
+      <button onclick="location.hash='testimonials'" class="fs-hero-sim-btn" >
         <span class="fs-hsb-icon">
           <span class="fs-hsb-ring"></span>
         </span>
         <span class="fs-hsb-text">
           <span class="fs-hsb-label">BLUMARK HOLDING</span>
-          <span class="fs-hsb-main">تعرّف على شركاتنا</span>
+          <span class="fs-hsb-main">شاهد المشاريع والابتكارات</span>
         </span>
       </button>
       <a href="#pricing"
@@ -789,11 +807,11 @@
       </div>
       <div class="glass-card rounded-2xl p-4 text-center float-anim" style="animation-delay: 0.5s">
         <div class="text-3xl font-black" style="color: #FF7A00">١</div>
-        <div class="text-xs text-gray-400 mt-1">شركة أم
+        <div class="text-xs text-gray-400 mt-1">شركة أم</div>
       </div>
       <div class="glass-card rounded-2xl p-4 text-center float-anim" style="animation-delay: 1s">
-        <div class="text-3xl font-black neon-text">السعودية</div>
-        <div class="text-xs text-gray-400 mt-1">مقر المجموعة</div>
+        <div class="text-3xl font-black neon-text">محلي</div>
+        <div class="text-xs text-gray-400 mt-1">مجموعة سعودية</div>
       </div>
     </div>
 
@@ -909,6 +927,107 @@
 </section>
 
 <!-- ══════════════════════════════════════ PRICING ══════════════════════════════════════ -->
+<section id="testimonials" class="py-24 section-bg relative z-10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 reveal">
+      <div class="inline-block px-4 py-1.5 rounded-full glass neon-border text-sm text-[#00A8FF] font-semibold mb-4">لمن نعمل</div>
+      <h2 class="text-4xl md:text-5xl font-black text-white mb-4">من مشاريعنا <span class="gradient-text">وابتكاراتنا</span></h2>
+      <p class="text-gray-400 text-lg">نميّز بين تجربة يمكن زيارتها، ونموذج قيد التأهيل. حالة المشروع مكتوبة على كل بطاقة.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- T1 -->
+      <div class="glass-card testimonial-card rounded-3xl p-7 reveal" style="transition-delay: 0.1s">
+        <div class="flex gap-1 mb-4">
+          <span class="star-icon"><span class="holding-stage">متاح للمشاهدة</span></span>
+        </div>
+        <p class="text-gray-300 text-sm leading-relaxed mb-6">مول رقمي تفاعلي يعرض المتاجر والتجارب، بتحكم لمس للجوال. التجربة متاحة للزيارة؛ الشراء الحقيقي لم يُفعّل.</p>
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center text-xl font-black text-white" style="background: linear-gradient(135deg, #00A8FF, #1E3A8A)">٠١</div>
+          <div>
+            <div class="font-bold text-white">بلومارك TOOLS</div>
+            <div class="text-xs text-gray-400"><a class="holding-card-link" href="https://tools.blumark24.com/" target="_blank" rel="noopener">افتح التجربة ↗</a></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- T2 -->
+      <div class="glass-card testimonial-card rounded-3xl p-7 reveal" style="transition-delay: 0.2s; border-color: rgba(0,168,255,0.4)">
+        <div class="flex gap-1 mb-4">
+          <span class="star-icon"><span class="holding-stage">منتج جاهز للمعاينة</span></span>
+        </div>
+        <p class="text-gray-300 text-sm leading-relaxed mb-6">حزمة عربية فيها حاسبة تسعير، سجل متابعة ودليل إطلاق. جاهزة للعرض؛ البيع الإلكتروني ينتظر تأكيد الأهلية والدفع.</p>
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center text-xl font-black text-white" style="background: linear-gradient(135deg, #FF7A00, #CC6200)">٠٢</div>
+          <div>
+            <div class="font-bold text-white">حزمة إطلاق الأعمال</div>
+            <div class="text-xs text-gray-400"><a class="holding-card-link" href="mailto:info@blumark24.com?subject=%D8%B7%D9%84%D8%A8%20%D9%85%D8%B9%D8%A7%D9%8A%D9%86%D8%A9%20%D8%AD%D8%B2%D9%85%D8%A9%20%D8%A5%D8%B7%D9%84%D8%A7%D9%82%20%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84">اطلب المعاينة ↗</a></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- T3 -->
+      <div class="glass-card testimonial-card rounded-3xl p-7 reveal" style="transition-delay: 0.3s">
+        <div class="flex gap-1 mb-4">
+          <span class="star-icon"><span class="holding-stage">نموذج قيد التأهيل</span></span>
+        </div>
+        <p class="text-gray-300 text-sm leading-relaxed mb-6">منظومة طلب وتوصيل تربط العميل والتاجر والمندوب. نؤهّل تجربة محدودة؛ ليس إطلاقًا تجاريًا ولا عرض تمويل مفتوحًا.</p>
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center text-xl font-black text-white" style="background: linear-gradient(135deg, #10B981, #059669)">٠٣</div>
+          <div>
+            <div class="font-bold text-white">نيمو</div>
+            <div class="text-xs text-gray-400">تجارة ولوجستيات</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- T4 -->
+      <div class="glass-card testimonial-card rounded-3xl p-7 reveal" style="transition-delay: 0.4s">
+        <div class="flex gap-1 mb-4">
+          <span class="star-icon"><span class="holding-stage">نموذج داخلي</span></span>
+        </div>
+        <p class="text-gray-300 text-sm leading-relaxed mb-6">مفهوم لمقر إداري يجمع المحادثات والاجتماعات والقرارات في مكان واحد. يجري التأهيل داخليًا؛ لا دخول عام.</p>
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center text-xl font-black text-white" style="background: linear-gradient(135deg, #1E3A8A, #00A8FF)">٠٤</div>
+          <div>
+            <div class="font-bold text-white">المقر الرقمي HQ</div>
+            <div class="text-xs text-gray-400">حوكمة واجتماعات</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- T5 -->
+      <div class="glass-card testimonial-card rounded-3xl p-7 reveal" style="transition-delay: 0.5s">
+        <div class="flex gap-1 mb-4">
+          <span class="star-icon"><span class="holding-stage">قيد التأهيل</span></span>
+        </div>
+        <p class="text-gray-300 text-sm leading-relaxed mb-6">أنظمة مؤسسية ووكلاء عمل حسب الأدوار والصلاحيات. نماذج قيد الاختبار، وليست منصة تجارية عامة.</p>
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center text-xl font-black text-white" style="background: linear-gradient(135deg, #8B5CF6, #6D28D9)">٠٥</div>
+          <div>
+            <div class="font-bold text-white">بلومارك CORE</div>
+            <div class="text-xs text-gray-400">أنظمة مؤسسية</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- T6 -->
+      <div class="glass-card testimonial-card rounded-3xl p-7 reveal" style="transition-delay: 0.6s; background: linear-gradient(135deg, rgba(0,168,255,0.08), rgba(30,58,138,0.08))">
+        <div class="flex gap-1 mb-4">
+          <span class="star-icon"><span class="holding-stage">حلول بلدية</span></span>
+        </div>
+        <p class="text-gray-300 text-sm leading-relaxed mb-6">حلول رقمية لسير العمل البلدي، ومنها الحصر الميداني. يمكن بحث سيناريو تعاون دون مشاركة بيانات أي جهة.</p>
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center text-xl font-black text-white" style="background: linear-gradient(135deg, #FF7A00, #FF4500)">٠٦</div>
+          <div>
+            <div class="font-bold text-white">SMART HSR</div>
+            <div class="text-xs text-gray-400">تقنية للقطاع البلدي</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 <section id="pricing" class="py-24 relative z-10">
   <div class="absolute inset-0 pointer-events-none" style="background: radial-gradient(ellipse 60% 40% at 50% 50%, rgba(0,168,255,0.05) 0%, transparent 70%)"></div>
 
@@ -927,7 +1046,7 @@
           <div class="text-3xl"><i class="fa-solid fa-rocket" style="color:#10B981"></i></div>
           <div>
             <div class="text-xl font-black text-white">شراكات أعمال</div>
-            <div class="text-xs text-[#10B981]">التعاون مع المجموعة</div>
+            <div class="text-xs text-[#10B981]">للجهات الحكومية وشركاء التنفيذ</div>
           </div>
         </div>
         <div class="mb-6">
@@ -1044,8 +1163,8 @@
         <div class="flex items-center gap-3 mb-6">
           <div class="text-3xl"><i class="fa-solid fa-crown" style="color:#c0a060"></i></div>
           <div>
-            <div class="text-xl font-black text-white">تواصل عام</div>
-            <div class="text-xs text-[#00A8FF]">مكتب القابضة</div>
+            <div class="text-xl font-black text-white">منشآت وأفراد</div>
+            <div class="text-xs text-[#00A8FF]">للمنشآت والأفراد</div>
           </div>
         </div>
         <div class="mb-6">
@@ -1053,7 +1172,7 @@
             <span class="text-5xl font-black text-white">تواصل</span>
             <span class="text-[#00A8FF] font-bold text-lg mb-2">&nbsp;</span>
           </div>
-          <div class="text-sm text-gray-400">استفسار مؤسسي</div>
+          <div class="text-sm text-gray-400">الخدمات والمنتجات</div>
         </div>
         <div class="h-px mb-6" style="background: linear-gradient(90deg, transparent, rgba(30,58,138,0.6), transparent)"></div>
 
@@ -1124,7 +1243,7 @@
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="text-center mb-16 reveal">
       <div class="inline-block px-4 py-1.5 rounded-full glass neon-border text-sm text-[#00A8FF] font-semibold mb-4">شركات المجموعة</div>
-      <h2 class="text-4xl md:text-5xl font-black text-white mb-4">أربع شركات <span class="gradient-text">لكل واحدة تخصصها</span></h2>
+      <h2 class="text-4xl md:text-5xl font-black text-white mb-4">أربع شركات <span class="gradient-text">تحت مظلة واحدة</span></h2>
       <p class="text-gray-400 text-lg">الشركات الأربع ضمن بلومارك القابضة، كل واحدة في مجالها.</p>
     </div>
 
@@ -1147,7 +1266,7 @@
       <div class="glass-card bento-tall rounded-3xl p-8 flex flex-col" style="transition-delay: 0.2s">
         <div class="w-16 h-16 rounded-2xl flex items-center justify-center text-3xl mb-5" style="background: rgba(255,122,0,0.1); border: 1px solid rgba(255,122,0,0.2)"><i class="fa-solid fa-robot" style="color:#FF7A00"></i></div>
         <h3 class="text-xl font-black text-white mb-3">BLUMARK ONE</h3>
-        <p class="text-gray-400 text-sm leading-relaxed flex-1">الخدمات الرقمية للأعمال. هذا هو موقع بلومارك سيرفس السابق تحت اسم ONE.</p>
+        <p class="text-gray-400 text-sm leading-relaxed flex-1">الخدمات الرقمية للأعمال. <a class="holding-card-link" href="https://one.blumark24.com/" target="_blank" rel="noopener">افتح موقع بلومارك ONE ↗</a></p>
         <div class="mt-6 space-y-3">
           <div class="flex items-center gap-3 p-3 rounded-xl" style="background: rgba(255,122,0,0.08); border: 1px solid rgba(255,122,0,0.15)">
             <span class="text-[#FF7A00] text-xs"><i class="fa-solid fa-bolt"></i></span>
@@ -1252,107 +1371,7 @@
 </section>
 
 <!-- ══════════════════════════════════════ TESTIMONIALS ══════════════════════════════════════ -->
-<section id="testimonials" class="py-24 section-bg relative z-10">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center mb-16 reveal">
-      <div class="inline-block px-4 py-1.5 rounded-full glass neon-border text-sm text-[#00A8FF] font-semibold mb-4">لمن نعمل</div>
-      <h2 class="text-4xl md:text-5xl font-black text-white mb-4">أعمال المجموعة <span class="gradient-text">في أكثر من قطاع</span></h2>
-      <p class="text-gray-400 text-lg">من الجهة الحكومية إلى الفرد: لكل زائر وجهة واضحة داخل المجموعة.</p>
-    </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-      <!-- T1 -->
-      <div class="glass-card testimonial-card rounded-3xl p-7 reveal" style="transition-delay: 0.1s">
-        <div class="flex gap-1 mb-4">
-          <span class="star-icon">◆</span>
-        </div>
-        <p class="text-gray-300 text-sm leading-relaxed mb-6">تنسّق القابضة الطلبات الحكومية وتوجّه الفرص التقنية والبلدية إلى الشركة المختصة.</p>
-        <div class="flex items-center gap-3">
-          <div class="w-12 h-12 rounded-full flex items-center justify-center text-xl font-black text-white" style="background: linear-gradient(135deg, #00A8FF, #1E3A8A)">م</div>
-          <div>
-            <div class="font-bold text-white">جهات حكومية</div>
-            <div class="text-xs text-gray-400">مسار للزائر</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- T2 -->
-      <div class="glass-card testimonial-card rounded-3xl p-7 reveal" style="transition-delay: 0.2s; border-color: rgba(0,168,255,0.4)">
-        <div class="flex gap-1 mb-4">
-          <span class="star-icon">◆</span>
-        </div>
-        <p class="text-gray-300 text-sm leading-relaxed mb-6">تواصل خاص مع مكتب القابضة لمناقشة فرص استثمار وشراكات محددة، دون عرض عام.</p>
-        <div class="flex items-center gap-3">
-          <div class="w-12 h-12 rounded-full flex items-center justify-center text-xl font-black text-white" style="background: linear-gradient(135deg, #FF7A00, #CC6200)">س</div>
-          <div>
-            <div class="font-bold text-white">مستثمرون وشركات استثمارية</div>
-            <div class="text-xs text-gray-400">مسار للزائر</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- T3 -->
-      <div class="glass-card testimonial-card rounded-3xl p-7 reveal" style="transition-delay: 0.3s">
-        <div class="flex gap-1 mb-4">
-          <span class="star-icon">◆</span>
-        </div>
-        <p class="text-gray-300 text-sm leading-relaxed mb-6">للشركات الصغيرة والمتوسطة: المواقع والكتالوج وقنوات الطلب عند بلومارك ONE.</p>
-        <div class="flex items-center gap-3">
-          <div class="w-12 h-12 rounded-full flex items-center justify-center text-xl font-black text-white" style="background: linear-gradient(135deg, #10B981, #059669)">ر</div>
-          <div>
-            <div class="font-bold text-white">منشآت صغيرة ومتوسطة</div>
-            <div class="text-xs text-gray-400">مسار للزائر</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- T4 -->
-      <div class="glass-card testimonial-card rounded-3xl p-7 reveal" style="transition-delay: 0.4s">
-        <div class="flex gap-1 mb-4">
-          <span class="star-icon">◆</span>
-        </div>
-        <p class="text-gray-300 text-sm leading-relaxed mb-6">للأفراد: تعرّف على شركات المجموعة، واستخدم قناة الشركة التي تقدم الخدمة أو المنتج.</p>
-        <div class="flex items-center gap-3">
-          <div class="w-12 h-12 rounded-full flex items-center justify-center text-xl font-black text-white" style="background: linear-gradient(135deg, #1E3A8A, #00A8FF)">ع</div>
-          <div>
-            <div class="font-bold text-white">أفراد</div>
-            <div class="text-xs text-gray-400">مسار للزائر</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- T5 -->
-      <div class="glass-card testimonial-card rounded-3xl p-7 reveal" style="transition-delay: 0.5s">
-        <div class="flex gap-1 mb-4">
-          <span class="star-icon">◆</span>
-        </div>
-        <p class="text-gray-300 text-sm leading-relaxed mb-6">تعاون تقني وتشغيلي مع الجهة المختصة.</p>
-        <div class="flex items-center gap-3">
-          <div class="w-12 h-12 rounded-full flex items-center justify-center text-xl font-black text-white" style="background: linear-gradient(135deg, #8B5CF6, #6D28D9)">ن</div>
-          <div>
-            <div class="font-bold text-white">شركاء أعمال</div>
-            <div class="text-xs text-gray-400">مكتب القابضة</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- T6 -->
-      <div class="glass-card testimonial-card rounded-3xl p-7 reveal" style="transition-delay: 0.6s; background: linear-gradient(135deg, rgba(0,168,255,0.08), rgba(30,58,138,0.08))">
-        <div class="flex gap-1 mb-4">
-          <span class="star-icon">◆</span>
-        </div>
-        <p class="text-gray-300 text-sm leading-relaxed mb-6">إذا لم تعرف الجهة المناسبة، راسل مكتب القابضة لنوجّه طلبك.</p>
-        <div class="flex items-center gap-3">
-          <div class="w-12 h-12 rounded-full flex items-center justify-center text-xl font-black text-white" style="background: linear-gradient(135deg, #FF7A00, #FF4500)">ف</div>
-          <div>
-            <div class="font-bold text-white">تواصل عام</div>
-            <div class="text-xs text-gray-400">مكتب القابضة</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
 
 <!-- ══════════════════════════════════════ VISION 2030 ══════════════════════════════════════ -->
 <section class="py-24 relative z-10">
@@ -1416,7 +1435,7 @@
       <div class="glass-card rounded-3xl p-8 reveal reveal-right">
         <h3 class="text-xl font-black text-white mb-6">راسل مكتب القابضة</h3>
         <div class="space-y-4">
-          <p class="text-gray-400 text-sm">اذكر فئتك (جهة حكومية، مستثمر، منشأة أو فرد)، وموضوع الاستفسار وطريقة مناسبة للتواصل. لا ترسل معلومات حساسة في المراسلة الأولى.</p>
+          <p class="text-gray-400 text-sm">اذكر اسم الجهة أو النشاط وموضوعك: تعاون حكومي، شراكة أو استثمار، خدمات منشأة، أو استفسار فردي. مكتب القابضة يوجّهك للجهة المختصة. لا ترسل بيانات حساسة في المراسلة الأولى.</p>
           <a href="mailto:info@blumark24.com?subject=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D8%A7%D9%85%20%7C%20%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B1%D9%83%20%D8%A7%D9%84%D9%82%D8%A7%D8%A8%D8%B6%D8%A9" target="_blank"
              class="btn-primary w-full flex items-center justify-center gap-3 py-3.5 rounded-xl text-white font-bold">
             <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
@@ -1451,7 +1470,7 @@
         <div class="glass-card rounded-2xl p-5 flex items-center gap-4">
           <div class="w-12 h-12 rounded-xl flex items-center justify-center text-xl" style="background: rgba(16,185,129,0.15); border: 1px solid rgba(16,185,129,0.3)"><i class="fa-solid fa-location-dot" style="color:#10B981;font-size:20px"></i></div>
           <div>
-            <div class="font-bold text-white text-sm">مناطق الخدمة</div>
+            <div class="font-bold text-white text-sm">المقر</div>
             <div class="text-gray-400 text-sm">المملكة العربية السعودية</div>
           </div>
         </div>
@@ -1483,7 +1502,7 @@
       <!-- Brand -->
       <div class="md:col-span-2">
         <div class="mb-4">
-          <img src="assets/branding/blumark24-official-blue.png" alt="Blumark24" style="width:125px;height:auto;object-fit:contain;max-width:160px;opacity:0.95">
+          <span style="font-weight:900;font-size:1rem;color:#fff">بلومارك القابضة</span>
         </div>
         <p class="text-gray-400 text-sm leading-relaxed max-w-sm">
           وكالة تسويق رقمي سعودية متخصصة في حلول الذكاء الاصطناعي لتحويل الأعمال ومواكبة رؤية 2030
@@ -1512,7 +1531,7 @@
           <li><a href="#services" class="hover:text-[#00A8FF] transition-colors">الخدمات الرقمية</a></li>
           <li><a href="#services" class="hover:text-[#00A8FF] transition-colors">برمجيات التشغيل</a></li>
           <li><a href="#services" class="hover:text-[#00A8FF] transition-colors">الحلول البلدية</a></li>
-          <li><a href="#services" class="hover:text-[#00A8FF] transition-colors">مكتب القابضة</a></li>
+          <li><a href="#testimonials" class="hover:text-[#00A8FF] transition-colors">المشاريع والابتكارات</a></li>
         </ul>
       </div>
 
@@ -1789,7 +1808,7 @@ function holdingReply(question) {
   if (/فرد|أفراد|شراء|منتج|عملاء|b2c|دعم/i.test(v)) return 'للأفراد: اختر الشركة المعنية بالمنتج أو الخدمة من قسم شركاتنا وتواصل عبر قناتها الرسمية. للاستفسار عن الجهة المناسبة: info@blumark24.com.';
   if (/الشركات|شركاتكم|القابضة|مين أنتم|من أنتم|core|smart hsr|blumark os/i.test(v)) return 'بلومارك القابضة تجمع أربع شركات: CORE للأنظمة المؤسسية، ONE للخدمات الرقمية، OS لبرمجيات التشغيل، وSMART HSR للحلول البلدية.';
   if (/شراك|تعاون|تنفيذ|توريد/i.test(v)) return 'لشراكات الأعمال والتعاون التقني أو التشغيلي، راسل مكتب القابضة على info@blumark24.com واذكر جهة عملك ونطاق التعاون باختصار.';
-  return 'أقدر أوجّهك داخل مجموعة بلومارك. اختر الجهة الأقرب: جهة حكومية، مستثمر، منشأة، أو فرد. للاستفسار العام: info@blumark24.com.';
+  return 'أقدر أوجّهك داخل مجموعة بلومارك. للمشاريع والابتكارات ارجع إلى القسم المخصص في الصفحة. اختر الجهة الأقرب: جهة حكومية، مستثمر، منشأة، أو فرد. للاستفسار العام: info@blumark24.com.';
 }
 function _fetchReply(message) { addMessage(holdingReply(message),true); }
 function sendChat() {const input=document.getElementById('chat-input');const t=input.value.trim().slice(0,240);if(!t)return;input.value='';addMessage(t,false);_fetchReply(t);}
