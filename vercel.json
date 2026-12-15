@@ -4,5 +4,47 @@
     "api/chat.js": {
       "maxDuration": 30
     }
-  }
+  },
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/holding.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.blumark24.com"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "/holding.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "blumark24.com"
+        }
+      ]
+    },
+    {
+      "source": "/index.html",
+      "destination": "/holding.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.blumark24.com"
+        }
+      ]
+    },
+    {
+      "source": "/index.html",
+      "destination": "/holding.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "blumark24.com"
+        }
+      ]
+    }
+  ]
 }
